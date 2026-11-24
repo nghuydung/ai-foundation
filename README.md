@@ -82,3 +82,25 @@ Mở week01\_day01.ipynb và chọn kernel Python (ai-foundation).
 
 \- .gitignore: các mục Git cần bỏ qua.
 
+## Buổi 2 — Xử lý record
+
+Chương trình tạo 100 record mẫu, làm sạch text, loại record
+không hợp lệ, loại trùng ID, thống kê và xuất JSON.
+
+### Chạy chương trình
+
+```powershell
+.\.venv\Scripts\python.exe day02_records.py
+```
+
+Kết quả: 96 record hợp lệ, mỗi category có 32 record.
+Báo cáo được lưu tại day02_report.json.
+
+### Chạy kiểm thử
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest tests/test_records.py -v
+```
+
+Có 5 test: đầu vào rỗng, thiếu category, category không hợp lệ,
+giữ record đầu khi trùng ID và giữ nguyên dữ liệu gốc.

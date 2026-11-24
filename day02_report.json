@@ -1,0 +1,690 @@
+{
+  "total_records": 96,
+  "counts_by_category": {
+    "ai": 32,
+    "code": 32,
+    "data": 32
+  },
+  "ids_by_category": {
+    "ai": [
+      1,
+      4,
+      7,
+      13,
+      16,
+      19,
+      22,
+      25,
+      28,
+      31,
+      34,
+      37,
+      43,
+      46,
+      49,
+      52,
+      55,
+      58,
+      61,
+      64,
+      67,
+      70,
+      73,
+      76,
+      79,
+      82,
+      85,
+      88,
+      91,
+      94,
+      97,
+      100
+    ],
+    "code": [
+      2,
+      5,
+      8,
+      11,
+      14,
+      17,
+      23,
+      26,
+      29,
+      32,
+      35,
+      38,
+      41,
+      44,
+      47,
+      50,
+      53,
+      56,
+      59,
+      62,
+      65,
+      68,
+      71,
+      74,
+      77,
+      80,
+      83,
+      86,
+      89,
+      92,
+      95,
+      98
+    ],
+    "data": [
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      33,
+      36,
+      39,
+      42,
+      45,
+      48,
+      51,
+      54,
+      57,
+      60,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78,
+      81,
+      84,
+      87,
+      90,
+      93,
+      96,
+      99
+    ]
+  },
+  "records": [
+    {
+      "id": 1,
+      "category": "ai",
+      "text": "Tài liệu số 1",
+      "source": "synthetic"
+    },
+    {
+      "id": 4,
+      "category": "ai",
+      "text": "Tài liệu số 4",
+      "source": "synthetic"
+    },
+    {
+      "id": 7,
+      "category": "ai",
+      "text": "Tài liệu số 7",
+      "source": "synthetic"
+    },
+    {
+      "id": 13,
+      "category": "ai",
+      "text": "Tài liệu số 13",
+      "source": "synthetic"
+    },
+    {
+      "id": 16,
+      "category": "ai",
+      "text": "Tài liệu số 16",
+      "source": "synthetic"
+    },
+    {
+      "id": 19,
+      "category": "ai",
+      "text": "Tài liệu số 19",
+      "source": "synthetic"
+    },
+    {
+      "id": 22,
+      "category": "ai",
+      "text": "Tài liệu số 22",
+      "source": "synthetic"
+    },
+    {
+      "id": 25,
+      "category": "ai",
+      "text": "Tài liệu số 25",
+      "source": "synthetic"
+    },
+    {
+      "id": 28,
+      "category": "ai",
+      "text": "Tài liệu số 28",
+      "source": "synthetic"
+    },
+    {
+      "id": 31,
+      "category": "ai",
+      "text": "Tài liệu số 31",
+      "source": "synthetic"
+    },
+    {
+      "id": 34,
+      "category": "ai",
+      "text": "Tài liệu số 34",
+      "source": "synthetic"
+    },
+    {
+      "id": 37,
+      "category": "ai",
+      "text": "Tài liệu số 37",
+      "source": "synthetic"
+    },
+    {
+      "id": 43,
+      "category": "ai",
+      "text": "Tài liệu số 43",
+      "source": "synthetic"
+    },
+    {
+      "id": 46,
+      "category": "ai",
+      "text": "Tài liệu số 46",
+      "source": "synthetic"
+    },
+    {
+      "id": 49,
+      "category": "ai",
+      "text": "Tài liệu số 49",
+      "source": "synthetic"
+    },
+    {
+      "id": 52,
+      "category": "ai",
+      "text": "Tài liệu số 52",
+      "source": "synthetic"
+    },
+    {
+      "id": 55,
+      "category": "ai",
+      "text": "Tài liệu số 55",
+      "source": "synthetic"
+    },
+    {
+      "id": 58,
+      "category": "ai",
+      "text": "Tài liệu số 58",
+      "source": "synthetic"
+    },
+    {
+      "id": 61,
+      "category": "ai",
+      "text": "Tài liệu số 61",
+      "source": "synthetic"
+    },
+    {
+      "id": 64,
+      "category": "ai",
+      "text": "Tài liệu số 64",
+      "source": "synthetic"
+    },
+    {
+      "id": 67,
+      "category": "ai",
+      "text": "Tài liệu số 67",
+      "source": "synthetic"
+    },
+    {
+      "id": 70,
+      "category": "ai",
+      "text": "Tài liệu số 70",
+      "source": "synthetic"
+    },
+    {
+      "id": 73,
+      "category": "ai",
+      "text": "Tài liệu số 73",
+      "source": "synthetic"
+    },
+    {
+      "id": 76,
+      "category": "ai",
+      "text": "Tài liệu số 76",
+      "source": "synthetic"
+    },
+    {
+      "id": 79,
+      "category": "ai",
+      "text": "Tài liệu số 79",
+      "source": "synthetic"
+    },
+    {
+      "id": 82,
+      "category": "ai",
+      "text": "Tài liệu số 82",
+      "source": "synthetic"
+    },
+    {
+      "id": 85,
+      "category": "ai",
+      "text": "Tài liệu số 85",
+      "source": "synthetic"
+    },
+    {
+      "id": 88,
+      "category": "ai",
+      "text": "Tài liệu số 88",
+      "source": "synthetic"
+    },
+    {
+      "id": 91,
+      "category": "ai",
+      "text": "Tài liệu số 91",
+      "source": "synthetic"
+    },
+    {
+      "id": 94,
+      "category": "ai",
+      "text": "Tài liệu số 94",
+      "source": "synthetic"
+    },
+    {
+      "id": 97,
+      "category": "ai",
+      "text": "Tài liệu số 97",
+      "source": "synthetic"
+    },
+    {
+      "id": 100,
+      "category": "ai",
+      "text": "Tài liệu số 100",
+      "source": "synthetic"
+    },
+    {
+      "id": 2,
+      "category": "code",
+      "text": "Tài liệu số 2",
+      "source": "synthetic"
+    },
+    {
+      "id": 5,
+      "category": "code",
+      "text": "Tài liệu số 5",
+      "source": "synthetic"
+    },
+    {
+      "id": 8,
+      "category": "code",
+      "text": "Tài liệu số 8",
+      "source": "synthetic"
+    },
+    {
+      "id": 11,
+      "category": "code",
+      "text": "Tài liệu số 11",
+      "source": "synthetic"
+    },
+    {
+      "id": 14,
+      "category": "code",
+      "text": "Tài liệu số 14",
+      "source": "synthetic"
+    },
+    {
+      "id": 17,
+      "category": "code",
+      "text": "Tài liệu số 17",
+      "source": "synthetic"
+    },
+    {
+      "id": 23,
+      "category": "code",
+      "text": "Tài liệu số 23",
+      "source": "synthetic"
+    },
+    {
+      "id": 26,
+      "category": "code",
+      "text": "Tài liệu số 26",
+      "source": "synthetic"
+    },
+    {
+      "id": 29,
+      "category": "code",
+      "text": "Tài liệu số 29",
+      "source": "synthetic"
+    },
+    {
+      "id": 32,
+      "category": "code",
+      "text": "Tài liệu số 32",
+      "source": "synthetic"
+    },
+    {
+      "id": 35,
+      "category": "code",
+      "text": "Tài liệu số 35",
+      "source": "synthetic"
+    },
+    {
+      "id": 38,
+      "category": "code",
+      "text": "Tài liệu số 38",
+      "source": "synthetic"
+    },
+    {
+      "id": 41,
+      "category": "code",
+      "text": "Tài liệu số 41",
+      "source": "synthetic"
+    },
+    {
+      "id": 44,
+      "category": "code",
+      "text": "Tài liệu số 44",
+      "source": "synthetic"
+    },
+    {
+      "id": 47,
+      "category": "code",
+      "text": "Tài liệu số 47",
+      "source": "synthetic"
+    },
+    {
+      "id": 50,
+      "category": "code",
+      "text": "Tài liệu số 50",
+      "source": "synthetic"
+    },
+    {
+      "id": 53,
+      "category": "code",
+      "text": "Tài liệu số 53",
+      "source": "synthetic"
+    },
+    {
+      "id": 56,
+      "category": "code",
+      "text": "Tài liệu số 56",
+      "source": "synthetic"
+    },
+    {
+      "id": 59,
+      "category": "code",
+      "text": "Tài liệu số 59",
+      "source": "synthetic"
+    },
+    {
+      "id": 62,
+      "category": "code",
+      "text": "Tài liệu số 62",
+      "source": "synthetic"
+    },
+    {
+      "id": 65,
+      "category": "code",
+      "text": "Tài liệu số 65",
+      "source": "synthetic"
+    },
+    {
+      "id": 68,
+      "category": "code",
+      "text": "Tài liệu số 68",
+      "source": "synthetic"
+    },
+    {
+      "id": 71,
+      "category": "code",
+      "text": "Tài liệu số 71",
+      "source": "synthetic"
+    },
+    {
+      "id": 74,
+      "category": "code",
+      "text": "Tài liệu số 74",
+      "source": "synthetic"
+    },
+    {
+      "id": 77,
+      "category": "code",
+      "text": "Tài liệu số 77",
+      "source": "synthetic"
+    },
+    {
+      "id": 80,
+      "category": "code",
+      "text": "Tài liệu số 80",
+      "source": "synthetic"
+    },
+    {
+      "id": 83,
+      "category": "code",
+      "text": "Tài liệu số 83",
+      "source": "synthetic"
+    },
+    {
+      "id": 86,
+      "category": "code",
+      "text": "Tài liệu số 86",
+      "source": "synthetic"
+    },
+    {
+      "id": 89,
+      "category": "code",
+      "text": "Tài liệu số 89",
+      "source": "synthetic"
+    },
+    {
+      "id": 92,
+      "category": "code",
+      "text": "Tài liệu số 92",
+      "source": "synthetic"
+    },
+    {
+      "id": 95,
+      "category": "code",
+      "text": "Tài liệu số 95",
+      "source": "synthetic"
+    },
+    {
+      "id": 98,
+      "category": "code",
+      "text": "Tài liệu số 98",
+      "source": "synthetic"
+    },
+    {
+      "id": 3,
+      "category": "data",
+      "text": "Tài liệu số 3",
+      "source": "synthetic"
+    },
+    {
+      "id": 6,
+      "category": "data",
+      "text": "Tài liệu số 6",
+      "source": "synthetic"
+    },
+    {
+      "id": 9,
+      "category": "data",
+      "text": "Tài liệu số 9",
+      "source": "synthetic"
+    },
+    {
+      "id": 12,
+      "category": "data",
+      "text": "Tài liệu số 12",
+      "source": "synthetic"
+    },
+    {
+      "id": 15,
+      "category": "data",
+      "text": "Tài liệu số 15",
+      "source": "synthetic"
+    },
+    {
+      "id": 18,
+      "category": "data",
+      "text": "Tài liệu số 18",
+      "source": "synthetic"
+    },
+    {
+      "id": 21,
+      "category": "data",
+      "text": "Tài liệu số 21",
+      "source": "synthetic"
+    },
+    {
+      "id": 24,
+      "category": "data",
+      "text": "Tài liệu số 24",
+      "source": "synthetic"
+    },
+    {
+      "id": 27,
+      "category": "data",
+      "text": "Tài liệu số 27",
+      "source": "synthetic"
+    },
+    {
+      "id": 33,
+      "category": "data",
+      "text": "Tài liệu số 33",
+      "source": "synthetic"
+    },
+    {
+      "id": 36,
+      "category": "data",
+      "text": "Tài liệu số 36",
+      "source": "synthetic"
+    },
+    {
+      "id": 39,
+      "category": "data",
+      "text": "Tài liệu số 39",
+      "source": "synthetic"
+    },
+    {
+      "id": 42,
+      "category": "data",
+      "text": "Tài liệu số 42",
+      "source": "synthetic"
+    },
+    {
+      "id": 45,
+      "category": "data",
+      "text": "Tài liệu số 45",
+      "source": "synthetic"
+    },
+    {
+      "id": 48,
+      "category": "data",
+      "text": "Tài liệu số 48",
+      "source": "synthetic"
+    },
+    {
+      "id": 51,
+      "category": "data",
+      "text": "Tài liệu số 51",
+      "source": "synthetic"
+    },
+    {
+      "id": 54,
+      "category": "data",
+      "text": "Tài liệu số 54",
+      "source": "synthetic"
+    },
+    {
+      "id": 57,
+      "category": "data",
+      "text": "Tài liệu số 57",
+      "source": "synthetic"
+    },
+    {
+      "id": 60,
+      "category": "data",
+      "text": "Tài liệu số 60",
+      "source": "synthetic"
+    },
+    {
+      "id": 63,
+      "category": "data",
+      "text": "Tài liệu số 63",
+      "source": "synthetic"
+    },
+    {
+      "id": 66,
+      "category": "data",
+      "text": "Tài liệu số 66",
+      "source": "synthetic"
+    },
+    {
+      "id": 69,
+      "category": "data",
+      "text": "Tài liệu số 69",
+      "source": "synthetic"
+    },
+    {
+      "id": 72,
+      "category": "data",
+      "text": "Tài liệu số 72",
+      "source": "synthetic"
+    },
+    {
+      "id": 75,
+      "category": "data",
+      "text": "Tài liệu số 75",
+      "source": "synthetic"
+    },
+    {
+      "id": 78,
+      "category": "data",
+      "text": "Tài liệu số 78",
+      "source": "synthetic"
+    },
+    {
+      "id": 81,
+      "category": "data",
+      "text": "Tài liệu số 81",
+      "source": "synthetic"
+    },
+    {
+      "id": 84,
+      "category": "data",
+      "text": "Tài liệu số 84",
+      "source": "synthetic"
+    },
+    {
+      "id": 87,
+      "category": "data",
+      "text": "Tài liệu số 87",
+      "source": "synthetic"
+    },
+    {
+      "id": 90,
+      "category": "data",
+      "text": "Tài liệu số 90",
+      "source": "synthetic"
+    },
+    {
+      "id": 93,
+      "category": "data",
+      "text": "Tài liệu số 93",
+      "source": "synthetic"
+    },
+    {
+      "id": 96,
+      "category": "data",
+      "text": "Tài liệu số 96",
+      "source": "synthetic"
+    },
+    {
+      "id": 99,
+      "category": "data",
+      "text": "Tài liệu số 99",
+      "source": "synthetic"
+    }
+  ]
+}
