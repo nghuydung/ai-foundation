@@ -104,3 +104,32 @@ Báo cáo được lưu tại day02_report.json.
 
 Có 5 test: đầu vào rỗng, thiếu category, category không hợp lệ,
 giữ record đầu khi trùng ID và giữ nguyên dữ liệu gốc.
+## Buổi 3 — Hàm, module và CLI
+
+- text_utils.py: chuẩn hóa văn bản và làm sạch danh sách tên.
+- io_utils.py: đọc và ghi báo cáo JSON.
+- day03_main.py: nhận đường dẫn từ dòng lệnh, xử lý lỗi và điều phối chương trình.
+
+Chạy:
+`python day03_main.py --input day02_report.json --output day03_report.json`
+
+Xem hướng dẫn:
+`python day03_main.py --help`
+
+Chạy toàn bộ test:
+`python -m pytest tests -v`
+
+## Buổi 4 — OOP, pathlib và logging
+
+- models.py: các dataclass Document, Query và SearchResult.
+- day04_oop.py: sử dụng object và composition.
+- day04_paths.py: tạo thư mục, ghi và đọc văn bản UTF-8.
+- day04_logging.py: ghi log INFO, WARNING, ERROR và xử lý file không tồn tại.
+- tests/test_models.py: kiểm tra đếm từ, nội dung rỗng và composition.
+
+Chạy ví dụ:
+`python day04_oop.py`
+`python day04_paths.py`
+`python day04_logging.py`
+
+Dòng ERROR khi đọc missing.txt là tình huống thử nghiệm có chủ ý.
