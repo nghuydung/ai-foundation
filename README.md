@@ -133,3 +133,24 @@ Chạy ví dụ:
 `python day04_logging.py`
 
 Dòng ERROR khi đọc missing.txt là tình huống thử nghiệm có chủ ý.
+
+## Buổi 5 — Đọc và chuẩn hóa dữ liệu
+
+- day05_json.py: đọc JSON dạng danh sách.
+- day05_csv.py: đọc CSV và chuyển ID thành số nguyên.
+- day05_ingest.py: đọc JSONL, bỏ dòng trắng và cảnh báo dữ liệu lỗi.
+- ingest_utils.py: chuẩn hóa record, giữ text gốc và nguồn file.
+- text_utils.py: chuẩn hóa Unicode NFC và khoảng trắng.
+- tests/test_ingest.py: kiểm tra Unicode, dữ liệu gốc và metadata.
+
+Chạy:
+`python day05_json.py`
+`python day05_csv.py`
+`python day05_ingest.py`
+
+Đầu ra nằm trong outputs/day05:
+- from_json.json: 2 record.
+- from_csv.json: 2 record.
+- from_jsonl.json: 3 record.
+
+Dữ liệu mẫu có lỗi được tạo có chủ ý để kiểm tra cảnh báo và bỏ qua.
