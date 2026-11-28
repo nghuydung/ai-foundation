@@ -5,3 +5,4 @@ __pycache__/
 outputs/
 report_copy.json
 day03_report.json
+.venv-check/

@@ -154,3 +154,22 @@ Chạy:
 - from_jsonl.json: 3 record.
 
 Dữ liệu mẫu có lỗi được tạo có chủ ý để kiểm tra cảnh báo và bỏ qua.
+## Buổi 6 — Kiểm thử và Git workflow
+
+- Dùng parametrization để kiểm tra nhiều bộ dữ liệu.
+- Dùng fixture và tmp_path để chuẩn bị dữ liệu, thư mục tạm.
+- Dùng pytest.raises để kiểm tra lỗi dự kiến.
+- Đã tạo commit trên week01_tests và merge về master.
+
+### Kiểm tra cài đặt trong môi trường mới
+
+```powershell
+python -m venv .venv-check
+.\.venv-check\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv-check\Scripts\python.exe -m pytest tests -v
+.\.venv-check\Scripts\python.exe main.py
+```
+
+Đã xác nhận trên Windows với Python 3.11.9:
+- 19 test pass.
+- main.py chạy được, điểm trung bình là 7.0.
