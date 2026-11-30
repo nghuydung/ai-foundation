@@ -1,4 +1,4 @@
-\# AI Foundation — Buổi 1
+# AI Foundation — Buổi 1
 
 
 
@@ -8,7 +8,7 @@ Bài toán mẫu: tính điểm trung bình bằng NumPy.
 
 
 
-\## Yêu cầu
+## Yêu cầu
 
 
 
@@ -16,7 +16,7 @@ Python 3.11.
 
 
 
-\## Cài đặt
+## Cài đặt
 
 
 
@@ -28,7 +28,7 @@ Mở PowerShell tại thư mục project:
 
 python -m venv .venv
 
-.\\.venv\\Scripts\\Activate.ps1
+.\.venv\Scripts\Activate.ps1
 
 python -m pip install -r requirements.txt
 
@@ -36,7 +36,7 @@ python -m pip install -r requirements.txt
 
 
 
-\## Chạy script
+## Chạy script
 
 
 
@@ -52,7 +52,7 @@ Với danh sách \[8, 4, 6, 10], điểm trung bình là 7.0.
 
 
 
-\## Chạy notebook
+## Chạy notebook
 
 
 
@@ -70,17 +70,17 @@ Mở week01\_day01.ipynb và chọn kernel Python (ai-foundation).
 
 
 
-\## Các file chính
+## Các file chính
 
 
 
-\- main.py: chương trình tính điểm trung bình.
+- main.py: chương trình tính điểm trung bình.
 
-\- week01\_day01.ipynb: notebook thực hành và ghi chú.
+- week01_day01.ipynb: notebook thực hành và ghi chú.
 
-\- requirements.txt: thư viện cùng phiên bản.
+- requirements.txt: thư viện cùng phiên bản.
 
-\- .gitignore: các mục Git cần bỏ qua.
+- .gitignore: các mục Git cần bỏ qua.
 
 ## Buổi 2 — Xử lý record
 
@@ -173,3 +173,28 @@ python -m venv .venv-check
 Đã xác nhận trên Windows với Python 3.11.9:
 - 19 test pass.
 - main.py chạy được, điểm trung bình là 7.0.
+
+## Buổi 7 — Mảng NumPy
+
+Notebook: `notebooks/week02_day01.ipynb`.
+
+- Mảng 1D, 2D, 3D và các thuộc tính ndim, shape, size, dtype.
+- Lấy phần tử và slicing theo hàng, cột.
+- Reshape giữ nguyên số phần tử; chuyển vị mảng 2D hoán đổi hàng và cột.
+- Tính tổng và trung bình theo axis; axis là chiều được cộng gộp.
+- Slicing cơ bản tạo view chia sẻ dữ liệu; copy tạo bản sao dữ liệu số độc lập.
+- Bài tổng hợp: tính điểm trung bình từng sinh viên và sao chép hai cột đầu.
+
+### Mở notebook
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+jupyter notebook
+```
+
+Mở `notebooks/week02_day01.ipynb`, chọn kernel của môi trường ai-foundation.
+Để kiểm tra chạy lại: khởi động lại kernel, chạy tất cả các ô rồi lưu notebook.
+
+Đã xác nhận notebook chạy từ đầu không lỗi trong môi trường `.venv`.
+Bài tổng hợp có shape (3, 4), 12 phần tử, trung bình từng sinh viên [8.0, 7.0, 7.5].
+Sửa bản sao hai cột đầu vẫn giữ điểm gốc grades[0, 0] bằng 8.0.
