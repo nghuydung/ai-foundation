@@ -198,3 +198,34 @@ Mở `notebooks/week02_day01.ipynb`, chọn kernel của môi trường ai-found
 Đã xác nhận notebook chạy từ đầu không lỗi trong môi trường `.venv`.
 Bài tổng hợp có shape (3, 4), 12 phần tử, trung bình từng sinh viên [8.0, 7.0, 7.5].
 Sửa bản sao hai cột đầu vẫn giữ điểm gốc grades[0, 0] bằng 8.0.
+
+## Buổi 8 — Vectorization, broadcasting và xử lý ma trận
+
+Notebook: `notebooks/week02_day02_numpy_vectorization.ipynb`.
+
+- Viết phép tính trên cả mảng, lọc phần tử và hàng bằng boolean mask.
+- Broadcasting so sánh shape từ phải sang trái; mỗi cặp kích thước phải bằng nhau hoặc có một bên bằng 1.
+- Phân biệt nhân từng phần tử bằng `*` và nhân ma trận/vector bằng `@`.
+- Chuẩn hóa từng feature theo cột, dùng axis=0; cột không đổi được đưa về 0 bằng mẫu số an toàn.
+- Dữ liệu giả lập có 1.000 mẫu, 10 features, dtype float64, seed 42; cột cuối cố định bằng 5.0.
+- Cosine similarity dùng tích vô hướng chia cho tích độ dài; hàm kiểm tra vector 1D cùng shape và từ chối vector 0.
+- Pairwise distance nhận A shape (n, d) và B shape (m, d), trả về D shape (n, m).
+
+### Hiểu shape trong pairwise distance
+
+- A được reshape thành (n, 1, d), B thành (1, m, d).
+- Phép trừ tạo diff shape (n, m, d): mỗi cặp mẫu giữ một vector chênh lệch features.
+- Tính norm theo axis=2 gộp features thành khoảng cách, cho D shape (n, m).
+- diff[i, j] là vector chênh lệch; D[i, j] là một số khoảng cách.
+
+### Đối chiếu và benchmark
+
+- Chuẩn hóa vectorized khớp bản dùng vòng lặp theo kiểm tra np.allclose.
+- Hai bản đều tính trung bình và độ lệch chuẩn bằng NumPy; bản loop lặp theo từng phần tử ở bước biến đổi.
+- timeit.repeat đo 5 đợt, mỗi đợt 10 lần gọi; lấy đợt nhanh nhất, chia cho 10 rồi đổi sang ms/lần.
+- Dữ liệu được tạo trước khi đo; các lệnh in kết quả nằm ngoài phần đo.
+- Thời gian và tỉ số cụ thể được lưu trong đầu ra ô benchmark, phụ thuộc lần chạy và môi trường đo.
+- Pairwise distance được kiểm tra với bảng khoảng cách tính tay và bản vòng lặp trên hai nhóm 5 và 4 mẫu, mỗi mẫu có 10 features.
+
+Đã chạy toàn bộ các ô Python theo thứ tự trong một tiến trình mới với Python 3.11.9 và NumPy 2.4.6, không lỗi.
+Để kiểm tra trong Jupyter: khởi động lại kernel, chạy tất cả các ô rồi lưu notebook.
